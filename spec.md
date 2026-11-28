@@ -188,3 +188,5 @@ flowchart LR
 | Thời điểm | Đổi gì | Vì sao |
 |---|---|---|
 |  |  |  |
+
+Không thay đổi gì sau CP4.
